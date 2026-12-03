@@ -6,7 +6,8 @@ using UnityEngine;
 [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 public class BarStool : MonoBehaviour
 {
-    [Range(3, 64)] public int segments = 24;   // 원을 몇 각형으로 나눌지
+    [Range(3, 64)] public int segments = 24
+;   // 원을 몇 각형으로 나눌지
 
     [Header("받침")]
     public float baseRadius = 0.22f;

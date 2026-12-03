@@ -43,7 +43,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _ImpactTime: 0
-    - _Opacity: 0
+    - _Opacity: 0.51
     - _QueueControl: 0
     - _QueueOffset: 0
     - _WaveSpeed: 2
