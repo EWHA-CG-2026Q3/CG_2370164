@@ -386,7 +386,7 @@ MonoBehaviour:
     m_Bits: 1
   m_VolumeTrigger: {fileID: 0}
   m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 1
+  m_RenderPostProcessing: 0
   m_Antialiasing: 0
   m_AntialiasingQuality: 2
   m_StopNaN: 0
@@ -2232,7 +2232,7 @@ VisualEffect:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1346207837}
   m_Enabled: 1
-  m_Asset: {fileID: 8926484042661614526, guid: e910a3ea1619c4044a7daa131f045ca0, type: 3}
+  m_Asset: {fileID: 8926484042661614526, guid: eb1e3476c6585114797ba57a59b99171, type: 3}
   m_InitialEventName: OnPlay
   m_InitialEventNameOverriden: 0
   m_StartSeed: 0
@@ -2274,7 +2274,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 1.2, z: 2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1910089929}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1393095480
@@ -4535,12 +4536,12 @@ Transform:
   m_GameObject: {fileID: 1910089924}
   serializedVersion: 2
   m_LocalRotation: {x: 0.000000021855694, y: 4.7767137e-16, z: 0.000000021855694, w: 1}
-  m_LocalPosition: {x: -0.01, y: 0.131, z: -9.537}
+  m_LocalPosition: {x: -0.01, y: -1.069, z: -11.537}
   m_LocalScale: {x: 0.08, y: 0.4, z: 0.08}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1555186220}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1346207840}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1919228739
 PrefabInstance:
@@ -5200,7 +5201,6 @@ SceneRoots:
   - {fileID: 383259528}
   - {fileID: 183117683}
   - {fileID: 568155754}
-  - {fileID: 1910089929}
   - {fileID: 376086943}
   - {fileID: 1346207840}
   - {fileID: 1078330696}

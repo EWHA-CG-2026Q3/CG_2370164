@@ -1,0 +1,25 @@
+{
+    "name": "Final.LanternTool",
+    "rootNamespace": "",
+    "references": [
+        "Unity.ProBuilder",
+        "Unity.ProBuilder.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.probuilder",
+            "expression": "1.0.0",
+            "define": "PROBUILDER_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}
